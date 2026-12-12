@@ -1,0 +1,38 @@
+{
+  "dataset_rows": 12330,
+  "purchase_count": 1908,
+  "features_used": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "excluded_feature": "PageValues",
+  "test_size": 2466,
+  "random_state": 42,
+  "selected_model_based_on_cv": "Random Forest",
+  "selected_model_test_metrics": {
+    "accuracy": 0.843877,
+    "precision": 0.471698,
+    "recall": 0.065445,
+    "f1": 0.114943,
+    "average_precision": 0.346907
+  },
+  "limitations": [
+    "Historical dataset",
+    "Offline session analysis",
+    "No causal conclusions"
+  ]
+}

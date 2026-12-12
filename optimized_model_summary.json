@@ -1,0 +1,36 @@
+{
+  "model": "Optimized Random Forest",
+  "hyperparameters": {
+    "model__class_weight": "balanced",
+    "model__max_depth": null,
+    "model__min_samples_leaf": 3
+  },
+  "threshold": 0.41,
+  "features_used": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "cv_average_precision": 0.3890437079891934,
+  "test_metrics": {
+    "threshold": 0.41,
+    "accuracy": 0.752636,
+    "precision": 0.321317,
+    "recall": 0.536649,
+    "f1": 0.401961,
+    "average_precision": 0.363526
+  }
+}
